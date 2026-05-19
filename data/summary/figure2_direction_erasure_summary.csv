@@ -1,0 +1,35 @@
+segment,target_key,predictor_class,predictor,orientation_original,orientation_symmetrized,test_auroc_original,test_auroc_symmetrized,delta_auroc_orig_minus_sym,test_top20_precision_original,test_top20_precision_symmetrized,layer,segment_label
+Rare_Earth,shock,directional,dir_weighted_imbalance__Rare_Earth__train_resid,positive,positive,0.6466666666666666,0.2911111111111111,0.3555555555555555,0.0833333333333333,0.0,mass,Rare earth
+Battery_Module,shock,directional,dir_mean_pair_asymmetry__Battery_Module__train_resid,negative,positive,0.4,0.2911111111111111,0.1088888888888889,0.0833333333333333,0.0,mass,Battery
+Adv_Material,shock,directional,dir_mean_pair_asymmetry__Adv_Material__train_resid,positive,positive,0.6288888888888889,0.2911111111111111,0.3377777777777778,0.1666666666666666,0.0,mass,Adv. material
+Machinery,shock,directional,dir_mean_pair_asymmetry__Machinery__train_resid,negative,positive,0.4177777777777778,0.2911111111111111,0.1266666666666667,0.0833333333333333,0.0,mass,Machinery
+Electric_Motor,shock,directional,dir_mean_pair_asymmetry__Electric_Motor__train_resid,negative,positive,0.4355555555555555,0.2911111111111111,0.1444444444444444,0.0833333333333333,0.0,mass,Motor
+Raw_Ore,shock,directional,dir_top10_absimbalance_share__Raw_Ore__train_resid,positive,positive,0.6688888888888889,0.2911111111111111,0.3777777777777777,0.1666666666666666,0.0,mass,Raw ore
+Li_Material,shock,directional,dir_weighted_imbalance__Li_Material__train_resid,positive,positive,0.6288888888888889,0.2911111111111111,0.3377777777777778,0.25,0.0,mass,Li material
+Power_Electronics,shock,directional,dir_mean_pair_asymmetry__Power_Electronics__train_resid,negative,positive,0.3822222222222222,0.2911111111111111,0.0911111111111111,0.0,0.0,mass,Power elec.
+Adv_Material,shock,directional,dir_mean_pair_asymmetry__Adv_Material__train_resid,negative,positive,0.5769230769230769,0.3983516483516483,0.1785714285714285,0.25,0.0,value,Adv. material
+Battery_Module,shock,directional,dir_weighted_imbalance__Battery_Module__train_resid,positive,positive,0.5796703296703297,0.3983516483516483,0.1813186813186814,0.1666666666666666,0.0,value,Battery
+EV_Final,shock,directional,dir_mean_pair_asymmetry__EV_Final__train_resid,positive,positive,0.5192307692307693,0.3983516483516483,0.1208791208791209,0.1666666666666666,0.0,value,EV final
+Electric_Motor,shock,directional,dir_weighted_imbalance__Electric_Motor__train_resid,positive,positive,0.5741758241758241,0.3983516483516483,0.1758241758241758,0.1666666666666666,0.0,value,Motor
+Li_Material,shock,directional,dir_mean_pair_asymmetry__Li_Material__train_resid,positive,positive,0.489010989010989,0.3983516483516483,0.0906593406593406,0.0833333333333333,0.0,value,Li material
+Machinery,shock,directional,dir_absimbalance_hhi__Machinery__train_resid,positive,positive,0.6565934065934066,0.3983516483516483,0.2582417582417582,0.1666666666666666,0.0,value,Machinery
+Power_Electronics,shock,directional,dir_mean_pair_asymmetry__Power_Electronics__train_resid,positive,positive,0.5934065934065934,0.3983516483516483,0.195054945054945,0.1666666666666666,0.0,value,Power elec.
+Rare_Earth,shock,directional,dir_mean_pair_asymmetry__Rare_Earth__train_resid,positive,positive,0.6016483516483516,0.3983516483516483,0.2032967032967033,0.25,0.0,value,Rare earth
+Raw_Ore,shock,directional,dir_absimbalance_hhi__Raw_Ore__train_resid,positive,positive,0.6730769230769231,0.3983516483516483,0.2747252747252748,0.25,0.0,value,Raw ore
+Rare_Earth,shock,undirected,undir_top10_pairflow_share__Rare_Earth__train_resid,negative,negative,0.6088888888888889,0.6088888888888889,0.0,0.0,0.0,mass,Rare earth
+Battery_Module,shock,undirected,undir_pairflow_hhi__Battery_Module__train_resid,negative,negative,0.5,0.5,0.0,0.1666666666666666,0.1666666666666666,mass,Battery
+Adv_Material,shock,undirected,undir_top10_pairflow_share__Adv_Material__train_resid,negative,negative,0.6377777777777778,0.6377777777777778,0.0,0.1666666666666666,0.1666666666666666,mass,Adv. material
+Machinery,shock,undirected,undir_top10_pairflow_share__Machinery__train_resid,negative,negative,0.4288888888888889,0.4288888888888889,0.0,0.0833333333333333,0.0833333333333333,mass,Machinery
+Electric_Motor,shock,undirected,undir_top10_pairflow_share__Electric_Motor__train_resid,negative,negative,0.3377777777777778,0.3377777777777778,0.0,0.0,0.0,mass,Motor
+Raw_Ore,shock,undirected,undir_top10_pairflow_share__Raw_Ore__train_resid,negative,negative,0.6333333333333333,0.6333333333333333,0.0,0.1666666666666666,0.1666666666666666,mass,Raw ore
+Li_Material,shock,undirected,undir_top10_pairflow_share__Li_Material__train_resid,negative,negative,0.5577777777777778,0.5577777777777778,0.0,0.1666666666666666,0.1666666666666666,mass,Li material
+Power_Electronics,shock,undirected,undir_pairflow_hhi__Power_Electronics__train_resid,negative,negative,0.36,0.36,0.0,0.0,0.0,mass,Power elec.
+Adv_Material,shock,undirected,undir_top10_pairflow_share__Adv_Material__train_resid,negative,negative,0.5302197802197802,0.5302197802197802,0.0,0.0833333333333333,0.0833333333333333,value,Adv. material
+Battery_Module,shock,undirected,undir_pairflow_hhi__Battery_Module__train_resid,positive,positive,0.5989010989010989,0.5989010989010989,0.0,0.1666666666666666,0.1666666666666666,value,Battery
+EV_Final,shock,undirected,undir_top1pct_pairflow_share__EV_Final__train_resid,positive,positive,0.4642857142857143,0.4642857142857143,0.0,0.0833333333333333,0.0833333333333333,value,EV final
+Electric_Motor,shock,undirected,undir_top1pct_pairflow_share__Electric_Motor__train_resid,negative,negative,0.5192307692307693,0.5192307692307693,0.0,0.0833333333333333,0.0833333333333333,value,Motor
+Li_Material,shock,undirected,undir_top10_pairflow_share__Li_Material__train_resid,negative,negative,0.6153846153846154,0.6153846153846154,0.0,0.1666666666666666,0.1666666666666666,value,Li material
+Machinery,shock,undirected,undir_top1pct_pairflow_share__Machinery__train_resid,positive,positive,0.6346153846153846,0.6346153846153846,0.0,0.1666666666666666,0.1666666666666666,value,Machinery
+Power_Electronics,shock,undirected,undir_top1pct_pairflow_share__Power_Electronics__train_resid,negative,negative,0.5521978021978022,0.5521978021978022,0.0,0.1666666666666666,0.1666666666666666,value,Power elec.
+Rare_Earth,shock,undirected,undir_top1pct_pairflow_share__Rare_Earth__train_resid,positive,positive,0.4972527472527472,0.4972527472527472,0.0,0.0833333333333333,0.0833333333333333,value,Rare earth
+Raw_Ore,shock,undirected,undir_top1pct_pairflow_share__Raw_Ore__train_resid,positive,positive,0.4972527472527472,0.4972527472527472,0.0,0.1666666666666666,0.1666666666666666,value,Raw ore

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this illustrative code, please cite the associated manuscript."
+title: "EV material-trade edge-orientation audit demo"
+authors:
+  - family-names: "Zhou"
+    given-names: "Xi-Yin"
+date-released: "2026-05-19"
+repository-code: "https://github.com/no838/ev-material-trade-orientation-audit"
+license: "NOASSERTION"

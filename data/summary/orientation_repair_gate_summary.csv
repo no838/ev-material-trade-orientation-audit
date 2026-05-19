@@ -1,0 +1,4 @@
+variant_id,link_id,horizon_months,test_n,test_positive_count,test_event_rate,observed_auroc,observed_top20_precision,observed_top20_hits,observed_topk,valid_bootstrap_reps,auroc_ci_low,auroc_ci_median,auroc_ci_high,top20_ci_low,top20_ci_median,top20_ci_high,variant_label
+old_edge_authority,upstream_dir_to_mid_absdev,3,59,5,0.0847457627118644,0.9407407407407408,0.4166666666666667,5,12,1912,0.8158489010989011,0.9333333333333332,1.0,0.0833333333333333,0.3333333333333333,0.5833333333333334,Old authority
+reporter_partner_raw_rebuilt,upstream_dir_to_mid_absdev,3,59,5,0.0847457627118644,0.9407407407407408,0.4166666666666667,5,12,1917,0.817957042957043,0.9345238095238096,1.0,0.0833333333333333,0.3333333333333333,0.5833333333333334,Reporter-partner
+trade_flow_raw_rebuilt,upstream_dir_to_mid_absdev,3,59,5,0.0847457627118644,0.6185185185185185,0.1666666666666666,2,12,1910,0.0,0.6190476190476191,0.896551724137931,0.0,0.1666666666666666,0.5,Repaired flow

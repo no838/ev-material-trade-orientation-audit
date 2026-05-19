@@ -1,0 +1,13 @@
+month,reporter,partner,trade_flow,stage,layer,weight
+2020-01,CHN,DEU,export,Li_Material,mass,120.0
+2020-01,DEU,CHN,import,Li_Material,mass,116.0
+2020-01,CHN,KOR,export,Battery_Module,mass,75.0
+2020-01,KOR,CHN,import,Battery_Module,mass,70.0
+2020-01,CHL,CHN,export,Raw_Ore,mass,210.0
+2020-01,CHN,CHL,import,Raw_Ore,mass,205.0
+2020-02,CHN,DEU,export,Li_Material,mass,142.0
+2020-02,DEU,CHN,import,Li_Material,mass,109.0
+2020-02,CHN,KOR,export,Battery_Module,mass,88.0
+2020-02,KOR,CHN,import,Battery_Module,mass,83.0
+2020-02,CHL,CHN,export,Raw_Ore,mass,190.0
+2020-02,CHN,CHL,import,Raw_Ore,mass,188.0
