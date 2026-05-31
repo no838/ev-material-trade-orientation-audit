@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this illustrative code, please cite the associated manuscript."
-title: "EV material-trade edge-orientation audit demo"
+message: "If you use this code and manuscript-level source tables, please cite the associated manuscript."
+title: "From trade-network diagnostics to resource policy: auditing edge orientation in electric-vehicle material trade networks"
 authors:
   - family-names: "Zhou"
     given-names: "Xi-Yin"
 date-released: "2026-05-19"
-repository-code: "https://github.com/no838/ev-material-trade-orientation-audit"
+repository-code: "https://github.com/no838/edge-orientation-audits-ev-material-trade-networks"
 license: "NOASSERTION"

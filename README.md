@@ -1,8 +1,8 @@
-# EV material-trade edge-orientation audit demo
+# From trade-network diagnostics to resource policy: auditing edge orientation in electric-vehicle material trade networks
 
-This repository provides lightweight illustrative code for the manuscript:
+This repository reproduces manuscript-level audit figures and reported summary diagnostics from deposited source tables for the manuscript:
 
-**Edge-orientation audits distinguish diagnostic asymmetry from physical-flow claims in electric-vehicle material trade networks**
+**From trade-network diagnostics to resource policy: auditing edge orientation in electric-vehicle material trade networks**
 
 The repository documents the core audit logic used in the manuscript:
 
@@ -13,14 +13,18 @@ The repository documents the core audit logic used in the manuscript:
 
 ## Scope
 
-This is a public illustrative code package. It is not a full raw-data release.
-The raw bilateral trade records are subject to the United Nations Comtrade access
-terms and are not redistributed here. Full processed analysis-ready tables can be
-requested from the corresponding author, subject to third-party data restrictions.
+This is a manuscript-level reproduction repository. It is not a redistribution
+of raw bilateral trade records. The raw records are subject to the United
+Nations Comtrade access terms and are therefore excluded.
+
+Manuscript-level source tables, summary diagnostics and figure-generation inputs
+are archived in data repositories (Mendeley Data / Zenodo records referenced by
+the manuscript package). This code repository reproduces manuscript-level
+diagnostics from those deposited tables.
 
 The files under `data/summary/` are manuscript-level summary/source tables used
-to check reported diagnostic values. The file under `data/example/` is synthetic
-and exists only to demonstrate the edge-orientation operations.
+to reproduce reported diagnostic values. The file under `data/example/` is
+synthetic and is included only to demonstrate edge-orientation operations.
 
 ## Quick start
 
@@ -81,4 +85,3 @@ rerouting, or substitutability loss.
 
 Do not commit raw Comtrade files, full analysis-ready tables, local cache files,
 credentials, API keys, or private intermediate outputs to this repository.
-
